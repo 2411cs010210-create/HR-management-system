@@ -1,0 +1,15 @@
+.layout{
+    display:flex;
+    min-height:100vh;
+    background:#f4f7fc;
+}
+
+.main{
+    flex:1;
+    padding:25px;
+    margin-left:260px;
+}
+
+.content{
+    margin-top:20px;
+}

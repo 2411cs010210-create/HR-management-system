@@ -1,0 +1,77 @@
+.department-form{
+
+    width:650px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.department-form h2{
+
+    margin-bottom:25px;
+
+    color:#2563eb;
+
+}
+
+.department-form input,
+.department-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.department-form input:focus,
+.department-form textarea:focus{
+
+    border:2px solid #2563eb;
+
+}
+
+.department-form button{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.department-form button:hover{
+
+    background:#1d4ed8;
+
+}

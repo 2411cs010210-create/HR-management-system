@@ -1,0 +1,127 @@
+.department-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+}
+
+.add-department{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+.department-search{
+
+    width:350px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+    margin-bottom:30px;
+
+}
+
+.department-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.department-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.department-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.department-card p{
+
+    color:gray;
+
+    margin:10px 0;
+
+}
+
+.department-footer{
+
+    margin:20px 0;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+}
+
+.department-buttons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.edit{
+
+    background:#f59e0b;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.delete{
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}

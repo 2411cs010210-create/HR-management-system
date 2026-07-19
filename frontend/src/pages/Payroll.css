@@ -1,0 +1,77 @@
+.payroll-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.payroll-header h2{
+    color:#2c3e50;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.payroll-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#ffffff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.payroll-table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.payroll-table th{
+    padding:15px;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+}
+
+.payroll-table td{
+    padding:14px;
+    text-align:center;
+    border-bottom:1px solid #eeeeee;
+    font-size:14px;
+}
+
+.payroll-table tbody tr:hover{
+    background:#f5f7ff;
+    transition:0.3s;
+}
+
+.payroll-table td strong{
+    color:#16a34a;
+    font-size:15px;
+}
+
+.payroll-table tbody tr:nth-child(even){
+    background:#fafafa;
+}
+
+.payroll-table tbody tr:nth-child(odd){
+    background:#ffffff;
+}
+
+@media (max-width:992px){
+
+    .payroll-table{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    .payroll-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .payroll-header h2{
+        font-size:22px;
+    }
+}
